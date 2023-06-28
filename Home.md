@@ -18,7 +18,7 @@
     5. CORS 해결방법 모르겠으면  SOP와 CORS 까지 정리한거 설명하면 알려줌
     6. DTO는 아래 Postman 캡쳐 참고 
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/aabb3a66-ddf3-41db-bb5e-8177fdae56a3/Untitled.png)
+    ![Untitled (1)](https://github.com/kbc1235/front-task/assets/55612761/5fd27b5b-fa94-4f4c-aeb0-3e8db65dba06)
     
 2. **components**폴더에는 공통으로 사용할 `input.tsx` 컴포넌트 하나를 생성
     1. input은 `value`와 `setValue`를 props로 받는다
@@ -32,7 +32,7 @@
     2. enum명은 InputType이고 “text”, “password”, “email” 3개의 enum 타입을 가짐.
     3. interface 명은 Session, 로그인시에 응답값으로 내려오는 값중 하나임.
     
-![Untitled (1)](https://github.com/kbc1235/front-task/assets/55612761/5fd27b5b-fa94-4f4c-aeb0-3e8db65dba06)
+
 
    
     
